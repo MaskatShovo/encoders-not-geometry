@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or protocol, please cite the paper."
+title: "Encoders, not geometry: a pre-registered study of temporal action hierarchy in frozen video representations"
+authors:
+  - family-names: "Wahid"
+    given-names: "Maskat Ibne"
+    affiliation: "BRAC University"
+date-released: 2026-11-24
+license: MIT

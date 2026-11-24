@@ -1,0 +1,5 @@
+Hyperbolic and matched Euclidean heads tie on three sealed FineGym test sets.
+Even label-supervised heads show no geometry effect (pre-registered, ±0.01).
+Deeper and wider synthetic trees, even in 2-D, give hyperbolic heads no edge.
+Eight frozen encoders differ 2.5-fold in action hierarchy beyond clip duration.
+Encoder choice matters about ten times more than embedding geometry.

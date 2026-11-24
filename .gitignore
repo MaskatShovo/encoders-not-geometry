@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.npy
+*.pt
+*.mp4
+*.tar.gz
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
