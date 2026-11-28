@@ -1,0 +1,22 @@
+{
+  "programs": [],
+  "streams": [
+    {
+      "codec_type": "video",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "duration": "9284.466667"
+    },
+    {
+      "codec_type": "audio",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "duration": "9284.522086"
+    }
+  ],
+  "format": {
+    "duration": "9284.522086"
+  }
+}

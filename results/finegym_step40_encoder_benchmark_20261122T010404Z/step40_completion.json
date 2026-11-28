@@ -1,0 +1,66 @@
+{
+  "stage": "40",
+  "run": "20261122T010404Z",
+  "encoders": [
+    "vjepa2_L",
+    "vjepa2_H",
+    "vjepa2_g",
+    "videomae_B",
+    "videomae_L",
+    "videomae_B_k400",
+    "dinov2_L"
+  ],
+  "missing": [
+    "clip_L"
+  ],
+  "embed_log": {
+    "videomae_B": {
+      "model": "MCG-NJU/videomae-base",
+      "commit": null,
+      "gate": 0.0,
+      "dim": 768,
+      "status": "ok"
+    },
+    "videomae_L": {
+      "model": "MCG-NJU/videomae-large",
+      "commit": null,
+      "gate": 0.0,
+      "dim": 1024,
+      "status": "ok"
+    },
+    "videomae_B_k400": {
+      "model": "MCG-NJU/videomae-base-finetuned-kinetics",
+      "commit": null,
+      "gate": 0.0,
+      "dim": 768,
+      "status": "ok"
+    },
+    "dinov2_L": {
+      "model": "facebook/dinov2-large",
+      "commit": null,
+      "gate": 0.0,
+      "dim": 1024,
+      "status": "ok"
+    },
+    "clip_L": {
+      "model": "openai/clip-vit-large-patch14",
+      "status": "FAILED",
+      "error": "AttributeError(\"'BaseModelOutputWithPooling' object has no attribute 'mean'\")"
+    },
+    "vjepa2_H": {
+      "model": "facebook/vjepa2-vith-fpc64-256",
+      "commit": null,
+      "gate": 0.0,
+      "dim": 1280,
+      "status": "ok"
+    },
+    "vjepa2_g": {
+      "model": "facebook/vjepa2-vitg-fpc64-256",
+      "commit": null,
+      "gate": 0.0,
+      "dim": 1408,
+      "status": "ok"
+    }
+  },
+  "prereg": "claude_workspace/GATH_JEPA_Step40_PREREGISTRATION.md"
+}

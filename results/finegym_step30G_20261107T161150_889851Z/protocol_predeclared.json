@@ -1,0 +1,11 @@
+{
+  "policy_version": "30G-v1",
+  "selection": "All deduplicated Gym99 elements in locked-video parent events with >=2 action classes and >=1 repeated class; no cap; no model scores.",
+  "query_eligibility": "Same-action positive and different-action sibling exist within the same source video and parent event; exclude self.",
+  "temporal_tolerance_seconds": 0.1,
+  "old_timestamp_tolerance_seconds": 1e-06,
+  "clip_sampling": "np.linspace(start,end,18)[1:-1]; cv2 POS_MSEC; BGR->RGB; resize224 INTER_LINEAR; uint8 (16,224,224,3)",
+  "metrics": "Freeze query/candidate membership in 30G. Step30G produces no model scores. Subsequent comparison: frozen cosine, saved train-only PCA cosine, Step29A Euclidean cosine, hyperbolic geodesic and hyperbolic cosine ablation; strict best-positive > best-sibling tie convention.",
+  "reporting": "Exact eligible queries, random-candidate chance, per-video and video-macro accuracy, query-paired differences, source-video uncertainty; six source videos only. Within-event action discrimination is not full semantic hierarchy.",
+  "test_rule": "No fitting, tuning, model selection or membership changes from test outcomes."
+}

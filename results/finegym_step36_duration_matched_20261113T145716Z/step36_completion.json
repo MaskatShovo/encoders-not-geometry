@@ -1,0 +1,13 @@
+{
+  "stage": "36",
+  "run": "20261113T145716Z",
+  "status": "COMPLETE",
+  "exploratory": true,
+  "tolerances": [
+    0.25,
+    0.1,
+    0.5
+  ],
+  "primary_tol": 0.25,
+  "note": "post hoc analysis on spent test sets; no model selection"
+}

@@ -1,0 +1,48 @@
+{
+  "run": "20261110T175144Z",
+  "preflight": {
+    "protocol_sha256": true,
+    "plan_sha256": true,
+    "query_sha256": true,
+    "step30I_complete": true,
+    "cat::gym99_categories.txt": true,
+    "cat::set_categories.txt": true,
+    "cat::gym288_categories.txt": true,
+    "pca_sha256": true
+  },
+  "dev_reproduction": {
+    "frozen_vjepa2_cosine": {
+      "val_correct": 33,
+      "val_queries": 77,
+      "expected": 33,
+      "match": true
+    },
+    "pca32_cosine": {
+      "val_correct": 32,
+      "val_queries": 77,
+      "expected": 32,
+      "match": true
+    },
+    "step29A_euclidean_cosine": {
+      "val_correct": 32,
+      "val_queries": 77,
+      "expected": 32,
+      "match": true
+    },
+    "step29A_hyperbolic_geodesic": {
+      "val_correct": 31,
+      "val_queries": 77,
+      "expected": 31,
+      "match": true
+    },
+    "step29A_hyperbolic_cosine_ablation": {
+      "val_correct": 33,
+      "val_queries": 77,
+      "expected": 33,
+      "match": true
+    }
+  },
+  "PASS": true,
+  "erratum": "Phase 2 dev run applied PCA to un-normalized embeddings; Step 28F/29A normalize first. Corrected dev numbers in dev_phase2_metrics_corrected_pca_and_29A.csv. Metric definitions unchanged.",
+  "test_data_read": false
+}

@@ -1,0 +1,58 @@
+{
+  "stage": "35",
+  "run": "20261112T180039Z",
+  "status": "COMPLETE",
+  "utc": "2026-11-12T18:06:15.545945+00:00",
+  "preflight": {
+    "protocol_sha256": true,
+    "plan_sha256": true,
+    "query_sha256": true,
+    "step30I_complete": true,
+    "cat::gym99_categories.txt": true,
+    "cat::set_categories.txt": true,
+    "cat::gym288_categories.txt": true,
+    "pca_sha256": true
+  },
+  "coverage": {
+    "apparatus": {
+      "UB": 755,
+      "BB": 328,
+      "FX": 29
+    },
+    "n_sets": 13,
+    "n_elements": 75,
+    "n_videos": 10
+  },
+  "H1": {
+    "hyperbolic": {
+      "spearman_radius_vs_scale": 0.7048055312607847,
+      "frac_clip_radius_gt_parent": 1.0,
+      "clip_radius": [
+        0.26477620005607605,
+        0.7142986059188843
+      ],
+      "window_radius": [
+        0.10928455740213394,
+        0.4108080267906189
+      ]
+    },
+    "euclidean": {
+      "spearman_radius_vs_scale": 0.7062559518854269,
+      "frac_clip_radius_gt_parent": 1.0,
+      "clip_radius": [
+        0.28507712483406067,
+        0.7932279706001282
+      ],
+      "window_radius": [
+        0.11052317172288895,
+        0.43814772367477417
+      ]
+    }
+  },
+  "scored_once": true,
+  "tuning_on_test": false,
+  "models_frozen_sha256": {
+    "hyperbolic": "a294de4ec8dadf9b70325c94b154f2d73f874702bfb908b2e3b2903f262b6654",
+    "euclidean": "2f356c325cc9dbb9037361ac64b405624d33ac43ffbc2d0b410fa39dcf8e5924"
+  }
+}

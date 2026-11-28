@@ -1,0 +1,18 @@
+{
+  "stage": "41",
+  "run": "20261122T045355Z",
+  "n_queries": 1970,
+  "n_source_videos": 26,
+  "encoders": [
+    "vjepa2_L",
+    "vjepa2_H",
+    "vjepa2_g",
+    "videomae_B",
+    "videomae_L",
+    "videomae_B_k400",
+    "dinov2_L",
+    "clip_L"
+  ],
+  "spearman_rank_vs_finegym": 0.6666666666666669,
+  "prereg": "claude_workspace/GATH_JEPA_Step41_PREREGISTRATION.md"
+}

@@ -1,0 +1,24 @@
+{
+  "stage": "32b",
+  "utc": "2026-11-10T18:09:21.998024+00:00",
+  "policy": "30G-v1 (all deduplicated Gym99 elements in eligible parent events; no cap; no model scores)",
+  "clips": 1112,
+  "valid_timestamps": 1112,
+  "eligible_parent_events": 110,
+  "eligible_queries": 426,
+  "per_video": {
+    "C5Yfd1IWjmM": 62,
+    "GEjRXo8Dvwc": 150,
+    "RLDjrhjikT4": 60,
+    "Z2T9B4qExzk": 166,
+    "aN3PC4tJokk": 81,
+    "jR0OFsCYcD4": 185,
+    "lrwiYiFGQZE": 149,
+    "pEoWudMTZbY": 76,
+    "upaJ16I0zmQ": 87,
+    "wYbfwx93VXk": 96
+  },
+  "plan_sha256": "0008581695678172c1b92942e6561123db4d881426e71c18fc10132cb35df980",
+  "no_overlap_with_dev_or_testA": true,
+  "sealed": true
+}

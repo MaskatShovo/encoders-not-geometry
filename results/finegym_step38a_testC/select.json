@@ -1,0 +1,11 @@
+{
+  "stage": "38a-select",
+  "utc": "2026-11-13T16:17:11.361235+00:00",
+  "seed": 20261113,
+  "n_videos": 10,
+  "min_potential_queries": 20,
+  "eligible_pool": 114,
+  "excluded_used": 22,
+  "lock_sha256": "cc94c62d120abf642a77c0caecbaac647c154968cf6e144d0794cbe20645435a",
+  "selection": "uniform random among unused eligible videos; no model scores"
+}

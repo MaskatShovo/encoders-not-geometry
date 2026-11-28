@@ -1,0 +1,27 @@
+{
+  "stage": "30G",
+  "run": "20261107T161150_889851Z",
+  "status": "AWAITING_VISUAL_REVIEW",
+  "checks": {
+    "six_videos": true,
+    "video_integrity": true,
+    "video_sample_decode": true,
+    "planned_timestamps_valid": true,
+    "old_timestamps_reproduced": true,
+    "all_locked_videos_in_plan": true,
+    "selected_ids_unique": true,
+    "protected_inputs_unchanged": true,
+    "spotcheck_decode": true
+  },
+  "planned_clips": 835,
+  "eligible_queries": 270,
+  "eligible_parent_events": 73,
+  "nonplanned_timestamp_exceptions": 0,
+  "input_unchanged": {
+    "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30F_test_set_lock.csv": true,
+    "/content/gdrive_verified/MyDrive/GATH_JEPA/data/finegym/finegym_annotation_info_v1.1.json": true,
+    "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_complete_hierarchy_mapping.csv": true,
+    "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_expanded_corrected_timestamps.csv": true
+  },
+  "report_directory": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z"
+}

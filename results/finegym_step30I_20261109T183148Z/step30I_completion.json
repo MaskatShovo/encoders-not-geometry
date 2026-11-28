@@ -1,0 +1,110 @@
+{
+  "stage": "30I",
+  "run": "20261109T183148Z",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "status": "COMPLETE",
+  "completed_utc": "2026-11-09T18:51:22.215617+00:00",
+  "output_dir": "/content/gdrive_verified/MyDrive/GATH_JEPA/features/finegym_independent_test_vjepa2_step30I",
+  "report_dir": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30I_20261109T183148Z",
+  "notebook": "https://colab.research.google.com/drive/1urBCkziItZ9PU_mTgxPXORBppGz2LmTD",
+  "acceptance": {
+    "valid_embeddings": "835/835",
+    "all_835_valid": true,
+    "unique": true,
+    "missing": [],
+    "extra": [],
+    "unresolved_failures": 0,
+    "norm_min": 46.391353607177734,
+    "norm_max": 55.2929801940918,
+    "n_distinct_embeddings": 835,
+    "preflight": {
+      "plan_sha256_matches_30G": true,
+      "query_sha256_matches_30G": true,
+      "protected_unchanged::finegym_step30F_test_set_lock.csv": true,
+      "protected_unchanged::finegym_annotation_info_v1.1.json": true,
+      "protected_unchanged::finegym_complete_hierarchy_mapping.csv": true,
+      "protected_unchanged::finegym_expanded_corrected_timestamps.csv": true
+    },
+    "preflight_all_true": true,
+    "per_video": {
+      "1JsRXIoR3C0": 109,
+      "5X85zLeLmks": 60,
+      "GCyW1jPfWdg": 308,
+      "Uo7ubem-G9I": 38,
+      "Wu1gxxpbF2o": 137,
+      "hibW8s4WQmQ": 183
+    },
+    "PASS": true
+  },
+  "gate": {
+    "stage": "30I-gate",
+    "run": "20261109T183148Z",
+    "utc": "2026-11-09T18:32:37.680566+00:00",
+    "preflight": {
+      "plan_sha256_matches_30G": true,
+      "query_sha256_matches_30G": true,
+      "protected_unchanged::finegym_step30F_test_set_lock.csv": true,
+      "protected_unchanged::finegym_annotation_info_v1.1.json": true,
+      "protected_unchanged::finegym_complete_hierarchy_mapping.csv": true,
+      "protected_unchanged::finegym_expanded_corrected_timestamps.csv": true
+    },
+    "env": {
+      "torch": "2.14.1+cu130",
+      "transformers": "5.22.1",
+      "gpu": "Tesla T4",
+      "python": "3.13.16",
+      "model": "facebook/vjepa2-vitl-fpc64-256"
+    },
+    "criterion": "cosine >= 0.9999 for every reproduced development embedding",
+    "all_exact": true,
+    "PASS": true,
+    "clips": [
+      {
+        "element_id": "ICL5k84viw0_E_006934_006969_A_0018_0020",
+        "cosine": 0.9999998807907104,
+        "max_abs_diff": 0.0,
+        "rmse": 0.0,
+        "exact_equal": true
+      },
+      {
+        "element_id": "e3EsDlpNo0c_E_003857_003958_A_0063_0064",
+        "cosine": 1.0000001192092896,
+        "max_abs_diff": 0.0,
+        "rmse": 0.0,
+        "exact_equal": true
+      },
+      {
+        "element_id": "hp2PJMAJqyA_E_008460_008492_A_0010_0011",
+        "cosine": 1.0,
+        "max_abs_diff": 0.0,
+        "rmse": 0.0,
+        "exact_equal": true
+      },
+      {
+        "element_id": "uDZVn-K4GE4_E_003944_003977_A_0028_0030",
+        "cosine": 1.0,
+        "max_abs_diff": 0.0,
+        "rmse": 0.0,
+        "exact_equal": true
+      },
+      {
+        "element_id": "yj0pNXcTK0k_E_005170_005205_A_0025_0028",
+        "cosine": 1.0000001192092896,
+        "max_abs_diff": 0.0,
+        "rmse": 0.0,
+        "exact_equal": true
+      },
+      {
+        "element_id": "yvZPHJu3kb0_E_003240_003280_A_0020_0022",
+        "cosine": 0.9999998807907104,
+        "max_abs_diff": 0.0,
+        "rmse": 0.0,
+        "exact_equal": true
+      }
+    ]
+  },
+  "embedding_function": "verbatim Step 26AF extract_original_vjepa_embedding",
+  "retrieval_scores_computed": false,
+  "model_training": false,
+  "test_labels_used": false
+}

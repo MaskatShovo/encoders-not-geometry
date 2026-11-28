@@ -1,0 +1,170 @@
+[
+  {
+    "a": "tch_hyperbolic_geodesic",
+    "b": "tch_euclidean_distance",
+    "mean_diff": -0.017985611510791366,
+    "ci95_video_bootstrap": [
+      -0.0525,
+      0.0141
+    ],
+    "per_video": {
+      "C5Yfd1IWjmM": -0.0376,
+      "GEjRXo8Dvwc": -0.0044,
+      "RLDjrhjikT4": -0.0111,
+      "Z2T9B4qExzk": 0.0582,
+      "aN3PC4tJokk": 0.0329,
+      "jR0OFsCYcD4": -0.0883,
+      "lrwiYiFGQZE": -0.0067,
+      "pEoWudMTZbY": -0.0658,
+      "upaJ16I0zmQ": 0.0077,
+      "wYbfwx93VXk": -0.0729
+    }
+  },
+  {
+    "a": "tch_hyperbolic_geodesic",
+    "b": "frozen_vjepa2_cosine",
+    "mean_diff": -0.0683453237410072,
+    "ci95_video_bootstrap": [
+      -0.1131,
+      -0.0131
+    ],
+    "per_video": {
+      "C5Yfd1IWjmM": -0.1237,
+      "GEjRXo8Dvwc": -0.0956,
+      "RLDjrhjikT4": -0.0611,
+      "Z2T9B4qExzk": -0.1446,
+      "aN3PC4tJokk": -0.1111,
+      "jR0OFsCYcD4": 0.0703,
+      "lrwiYiFGQZE": -0.0738,
+      "pEoWudMTZbY": -0.0088,
+      "upaJ16I0zmQ": -0.0881,
+      "wYbfwx93VXk": -0.1146
+    }
+  },
+  {
+    "a": "tch_hyperbolic_geodesic",
+    "b": "pca32_cosine",
+    "mean_diff": -0.06145083932853716,
+    "ci95_video_bootstrap": [
+      -0.1077,
+      0.0022
+    ],
+    "per_video": {
+      "C5Yfd1IWjmM": -0.0806,
+      "GEjRXo8Dvwc": -0.0911,
+      "RLDjrhjikT4": -0.0722,
+      "Z2T9B4qExzk": -0.1466,
+      "aN3PC4tJokk": -0.0782,
+      "jR0OFsCYcD4": 0.0991,
+      "lrwiYiFGQZE": -0.094,
+      "pEoWudMTZbY": -0.0307,
+      "upaJ16I0zmQ": -0.0996,
+      "wYbfwx93VXk": -0.0833
+    }
+  },
+  {
+    "a": "tch_hyperbolic_geodesic",
+    "b": "step29A_hyperbolic_geodesic",
+    "mean_diff": -0.06414868105515588,
+    "ci95_video_bootstrap": [
+      -0.1085,
+      -0.0019
+    ],
+    "per_video": {
+      "C5Yfd1IWjmM": -0.0806,
+      "GEjRXo8Dvwc": -0.0956,
+      "RLDjrhjikT4": -0.0667,
+      "Z2T9B4qExzk": -0.1506,
+      "aN3PC4tJokk": -0.0864,
+      "jR0OFsCYcD4": 0.0937,
+      "lrwiYiFGQZE": -0.0962,
+      "pEoWudMTZbY": -0.0351,
+      "upaJ16I0zmQ": -0.092,
+      "wYbfwx93VXk": -0.0868
+    }
+  },
+  {
+    "a": "tch_hyperbolic_geodesic",
+    "b": "tch_hyperbolic_cosine",
+    "mean_diff": 0.0065947242206235,
+    "ci95_video_bootstrap": [
+      -0.019,
+      0.0387
+    ],
+    "per_video": {
+      "C5Yfd1IWjmM": -0.043,
+      "GEjRXo8Dvwc": -0.0067,
+      "RLDjrhjikT4": -0.05,
+      "Z2T9B4qExzk": 0.0904,
+      "aN3PC4tJokk": -0.0041,
+      "jR0OFsCYcD4": -0.009,
+      "lrwiYiFGQZE": -0.0179,
+      "pEoWudMTZbY": 0.0877,
+      "upaJ16I0zmQ": -0.0192,
+      "wYbfwx93VXk": -0.0139
+    }
+  },
+  {
+    "a": "tch_euclidean_distance",
+    "b": "pca32_cosine",
+    "mean_diff": -0.043465227817745804,
+    "ci95_video_bootstrap": [
+      -0.1243,
+      0.0502
+    ],
+    "per_video": {
+      "C5Yfd1IWjmM": -0.043,
+      "GEjRXo8Dvwc": -0.0867,
+      "RLDjrhjikT4": -0.0611,
+      "Z2T9B4qExzk": -0.2048,
+      "aN3PC4tJokk": -0.1111,
+      "jR0OFsCYcD4": 0.1874,
+      "lrwiYiFGQZE": -0.0872,
+      "pEoWudMTZbY": 0.0351,
+      "upaJ16I0zmQ": -0.1073,
+      "wYbfwx93VXk": -0.0104
+    }
+  },
+  {
+    "a": "frozen_vjepa2_cosine",
+    "b": "duration_only_control",
+    "mean_diff": 0.1130095923261391,
+    "ci95_video_bootstrap": [
+      0.001,
+      0.2107
+    ],
+    "per_video": {
+      "C5Yfd1IWjmM": 0.2151,
+      "GEjRXo8Dvwc": 0.2578,
+      "RLDjrhjikT4": 0.1,
+      "Z2T9B4qExzk": 0.1948,
+      "aN3PC4tJokk": 0.2181,
+      "jR0OFsCYcD4": -0.1387,
+      "lrwiYiFGQZE": 0.1902,
+      "pEoWudMTZbY": -0.1711,
+      "upaJ16I0zmQ": 0.2989,
+      "wYbfwx93VXk": 0.0208
+    }
+  },
+  {
+    "a": "step29A_hyperbolic_geodesic",
+    "b": "step29A_euclidean_cosine",
+    "mean_diff": 0.00539568345323741,
+    "ci95_video_bootstrap": [
+      0.0007,
+      0.0095
+    ],
+    "per_video": {
+      "C5Yfd1IWjmM": 0.0,
+      "GEjRXo8Dvwc": 0.0,
+      "RLDjrhjikT4": -0.0,
+      "Z2T9B4qExzk": 0.008,
+      "aN3PC4tJokk": 0.0082,
+      "jR0OFsCYcD4": 0.0162,
+      "lrwiYiFGQZE": 0.0045,
+      "pEoWudMTZbY": 0.0044,
+      "upaJ16I0zmQ": -0.0077,
+      "wYbfwx93VXk": 0.0069
+    }
+  }
+]

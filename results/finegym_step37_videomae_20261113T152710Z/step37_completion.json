@@ -1,0 +1,12 @@
+{
+  "stage": "37",
+  "run": "20261113T152710Z",
+  "status": "COMPLETE",
+  "model_id": "MCG-NJU/videomae-base",
+  "hf_commit": null,
+  "pooling": "mean last_hidden_state",
+  "dims": 768,
+  "pca": "32 comps, fit on dev-train only",
+  "gate_max_diff": 0.0,
+  "note": "frozen encoder comparison; no training; tests A/B analysis labelled secondary"
+}

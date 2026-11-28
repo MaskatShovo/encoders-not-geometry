@@ -1,0 +1,187 @@
+[
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/GATH_JEPA_HANDOFF_AWAITING_VISUAL_REVIEW.md",
+    "bytes": 1079,
+    "sha256": "d81ddb490526e2a578aa25f53d4ec0474096d03a90f895affccd6bcf392992ba"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/GATH_JEPA_HANDOFF_COMPLETE.md",
+    "bytes": 9824,
+    "sha256": "2115ffa85124d04d0d714ba99b7b69a1dd081102bdb5163c6ab758364b6ae84e"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/GATH_JEPA_HANDOFF_IN_PROGRESS.md",
+    "bytes": 895,
+    "sha256": "6d7c2a06e6c0ce566393c8eb890c139b46763a6d46a1d6e853d6520c8d836d70"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/all_test_gym99_elements.csv",
+    "bytes": 164648,
+    "sha256": "1682d54bd6b2efc633bbe4af43fe645b4b1810f67dcad4c9d11afa951d62dccd"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/all_test_timestamp_audit.csv",
+    "bytes": 323018,
+    "sha256": "cf60b19d39e8bc15570fcb9ece6d5aae7f3d4f83ab7080390b0d9dc2d005813e"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/development_timestamp_crosscheck.csv",
+    "bytes": 19953,
+    "sha256": "fc6327f75a3e6fd431235de0fa232cd8d5ee238afe117b9c7b1db4e22cbc4d7f"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/event_coverage.csv",
+    "bytes": 11287,
+    "sha256": "b4ac18e8a13ad04fc2d9952027496c39d38855d1ffe881586b0698b86820a4fe"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/ffprobe_1JsRXIoR3C0.json",
+    "bytes": 335,
+    "sha256": "048fe2e67b7969db1d757ccec9d8e358edbfc2cf5d00e072a3067ecddb446756"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/ffprobe_5X85zLeLmks.json",
+    "bytes": 400,
+    "sha256": "0bbd863f6f9280787c9252b8eff1ccef6e7a526eb11935369b6de4bc69d615f0"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/ffprobe_GCyW1jPfWdg.json",
+    "bytes": 336,
+    "sha256": "5da85d1ee9fd30130b6123623ab7446725cdf7a55fd30c85f4fed3f3b1bfcf06"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/ffprobe_Uo7ubem-G9I.json",
+    "bytes": 335,
+    "sha256": "40b72af6b303778ef20ae2c2a7a48adcdd1231de79868fc202da789ebdd05f51"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/ffprobe_Wu1gxxpbF2o.json",
+    "bytes": 335,
+    "sha256": "07ad2b1f5bd93cb825a25f82f6549541b252ee1982f22f02f68da60d392580f1"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/ffprobe_hibW8s4WQmQ.json",
+    "bytes": 413,
+    "sha256": "0546fd9e55122664e2774e5edcc7b70ca342a75cdcb272e164779227b5fd4ea5"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/frozen_query_candidates.json",
+    "bytes": 203021,
+    "sha256": "74ff8f57c03c30b985301ac7acd1831007d5a289f2b57f69b9956bd10e058dff"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/input_sha256.json",
+    "bytes": 652,
+    "sha256": "6af627a0fb289611b2ea4335e1971ec87089b5ff197fb26d25e021394cec0458"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/machine_verification_summary.json",
+    "bytes": 1093,
+    "sha256": "2897447dfa5eee01826ed09a96e80d9db6cdfc64bf54bc49f24cf7b018538a44"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/previous_handoff.md",
+    "bytes": 895,
+    "sha256": "6d7c2a06e6c0ce566393c8eb890c139b46763a6d46a1d6e853d6520c8d836d70"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/protocol_predeclared.json",
+    "bytes": 1164,
+    "sha256": "9a7f12539b59e99ec3ee8753833c7b3d30f64afff38be0cddefa961a0d374f7b"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/seek_checks_1JsRXIoR3C0.json",
+    "bytes": 302,
+    "sha256": "9e9654b264cd6654b2b86176e120b575811bd83901af8439853dd7d99d49c569"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/seek_checks_5X85zLeLmks.json",
+    "bytes": 329,
+    "sha256": "e55b23c4853a9c3e8761323d2e29f6e172a724d0828f64c5d221f4064c12f74d"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/seek_checks_GCyW1jPfWdg.json",
+    "bytes": 294,
+    "sha256": "4e2ee4ec66b7cd867cc2841e6adfc892ec8eb4433e6a96f5aed8fd6c266738bc"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/seek_checks_Uo7ubem-G9I.json",
+    "bytes": 299,
+    "sha256": "0b88fc0617c490beb5140d9b1c0d97856fa294277ad67bdfce96f38e133966ca"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/seek_checks_Wu1gxxpbF2o.json",
+    "bytes": 279,
+    "sha256": "de9bcd61e535935ff7ba43438b4cfb3ae25b5716c3a682a526bc8918efe01bfb"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/seek_checks_hibW8s4WQmQ.json",
+    "bytes": 322,
+    "sha256": "62092f08b4b87d2ea380f96f02c30f05cc0fdf4ad00f4f1a4e4583b973513d64"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/spotcheck_1JsRXIoR3C0_E_004919_004954_A_0015_0016.png",
+    "bytes": 164968,
+    "sha256": "1ccd601f66293491128fd0e6a70c70e5d892235c1a886d1c2ec35e7d8166810a"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/spotcheck_5X85zLeLmks_E_004172_004257_A_0049_0050.png",
+    "bytes": 210650,
+    "sha256": "897dbd943b68e719aadb1dd402b1381144c8e8785bb6ba33780a3e9fd79ff8b2"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/spotcheck_GCyW1jPfWdg_E_004513_004552_A_0033_0034.png",
+    "bytes": 243403,
+    "sha256": "b27875997a6766249b42811bb294b0b250ecde6b15c067b6f0de4f9c95e6c55c"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/spotcheck_Uo7ubem-G9I_E_006233_006331_A_0021_0023.png",
+    "bytes": 195543,
+    "sha256": "706fbbabe8a28f89de0298e02b959f1bbfbb11e617e0cf379c13e5b10ab64caa"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/spotcheck_Wu1gxxpbF2o_E_002621_002653_A_0010_0012.png",
+    "bytes": 251444,
+    "sha256": "b7309ee73cda9f3873cf30145752f95dd438ee8a03117191b3c84dcda644a716"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/spotcheck_contact_sheet.png",
+    "bytes": 1077089,
+    "sha256": "0321bc9de9ecd3c401a9e84fed1a7134eb46ef057524a72c42f74716937772fc"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/spotcheck_records.json",
+    "bytes": 2608,
+    "sha256": "427dd2d9d49b1cae01ba64e7f3521dc01f3cf5970a033bcf6e10b219005370f9"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/step30G_completion.json",
+    "bytes": 1740,
+    "sha256": "276a16a33def68f636962ea5ec8e3a632820b8b8e7797a5363dc7fc1bd5e4573"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/test_clip_plan.csv",
+    "bytes": 208250,
+    "sha256": "868d5ced00ec33bdb0c05d5a65c141c3b7fb0a5a80215d2a53bf9ff6310bb30b"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/timestamp_exceptions.csv",
+    "bytes": 216,
+    "sha256": "67740f7da0b14bfa537a3b9d4f4ef58745cfe382cf5f039f33df965a56ef38ce"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/verification_code.py",
+    "bytes": 15229,
+    "sha256": "14644418a7a7a2e39704abc6f974d35381a9476e1484bf51ce2e545f8deb66ad"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/video_inventory.csv",
+    "bytes": 1108,
+    "sha256": "1b682bb922b1b7e991163af35b346879cecbdbfcabca8a8e1d7115f54cdbada5"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z/video_inventory_progress.csv",
+    "bytes": 1108,
+    "sha256": "1b682bb922b1b7e991163af35b346879cecbdbfcabca8a8e1d7115f54cdbada5"
+  }
+]

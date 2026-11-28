@@ -1,0 +1,32 @@
+[
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30I_20261109T183148Z/embedding_log.jsonl",
+    "bytes": 188866,
+    "sha256": "e13d57eab6a58f9d784c2993b397d4efe89ac43b5d2387e31a896a955150512f"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30I_20261109T183148Z/embedding_reproduction_gate.csv",
+    "bytes": 450,
+    "sha256": "a3b8ca97113992327762a9f77cf5e0272435c56a32b89e1888344a96799fe510"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30I_20261109T183148Z/gate.json",
+    "bytes": 1855,
+    "sha256": "37f9842ededfedc8da71908532cf759d2c5b601b164dd04e3acf94b32ceb5ac1"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30I_20261109T183148Z/step30I_code.py",
+    "bytes": 15105,
+    "sha256": "24c42eb61f52b089663d299706689d871f1ea111e83118ef3bc6f5e4f3fc7cfb"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30I_20261109T183148Z/step30I_completion.json",
+    "bytes": 3549,
+    "sha256": "ecd32664644cd6032f934e5dc9a40cfd1a38efc49872039f421ddd8a9228e75d"
+  },
+  {
+    "path": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30I_20261109T183148Z/test_embedding_manifest.csv",
+    "bytes": 257413,
+    "sha256": "0ba214f6adf227179926ced38ee3bc3efc5869e97a7593e1d51515e7b5d4bb3b"
+  }
+]

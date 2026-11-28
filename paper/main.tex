@@ -15,13 +15,13 @@
 \begin{abstract}
 Fine-grained human actions form hierarchies, and hyperbolic embeddings are often proposed to represent them. We test this claim on FineGym gymnastics, using a protocol built to resist common evaluation pitfalls:
 a cross-video hierarchical retrieval metric with a duration-only control and a duration-matched candidate pool;
-three disjoint test sets (26 videos, 3,278 clips), each sealed before the relevant models existed and scored once;
+three disjoint test sets (26 videos, 3,278 clips), each sealed before the models in its primary evaluation were trained;
 matched Euclidean twins for every hyperbolic model;
 and pre-registered primary comparisons.
-Across six matched comparisons covering self-supervised, containment-trained and label-supervised heads, hyperbolic and Euclidean embeddings are indistinguishable. The pre-registered label-supervised comparison is equivalent within $\pm 0.01$. A synthetic study shows that deeper and wider trees, even at two dimensions, do not change this.
-In contrast, a pre-registered benchmark of eight frozen encoders shows that every encoder carries hierarchy beyond clip duration, but the amount varies 2.5-fold. A Kinetics-supervised video model and an image self-distillation model (DINOv2) both exceed all self-supervised video models. Among those, feature prediction (V-JEPA~2) beats pixel reconstruction (VideoMAE).
-A second pre-registered benchmark on Diving48, a dataset built to require temporal reasoning, replicates two findings: every self-supervised video encoder exceeds duration, and feature prediction beats pixel reconstruction. There, however, the image models fall from second place to the middle of the ranking.
-For fine-grained action hierarchy, the choice of pretrained encoder matters roughly ten times more than the choice of embedding geometry.
+Across six matched comparisons covering self-supervised, containment-trained and label-supervised lightweight heads on frozen features, hyperbolic geometry gives no consistent retrieval advantage (all differences within 0.02). The pre-registered label-supervised comparison meets its pre-registered equivalence margin of $\pm 0.03$. A synthetic study finds no hyperbolic advantage for deeper and wider trees, even at two dimensions.
+In contrast, a pre-registered benchmark of eight frozen encoders shows that every encoder carries hierarchy beyond clip duration, but the amount varies 2.5-fold. A Kinetics-supervised video model and an image self-distillation model (DINOv2) both exceed all self-supervised video models. Among those, the V-JEPA~2 (feature prediction) checkpoints exceed the VideoMAE (pixel reconstruction) checkpoints of equal backbone size.
+A second pre-registered benchmark on Diving48, a dataset built to require temporal reasoning, replicates two findings: every self-supervised video encoder exceeds duration, and V-JEPA~2-L exceeds VideoMAE-L. There, however, the image models fall from second place to the middle of the ranking.
+In this frozen-feature, lightweight-head setting, the choice of pretrained encoder changes hierarchy retrieval roughly ten times more than the choice of embedding geometry.
 \end{abstract}
 
 \begin{keyword}
@@ -43,9 +43,9 @@ We ask three questions:
 Our contributions are:
 \begin{itemize}
 \item a hierarchical retrieval protocol with duration controls, a duration-matched pool and a video-level bootstrap;
-\item a replicated null result on geometry, across self-supervised, containment-trained and label-supervised heads and three sealed test sets, with a pre-registered equivalence margin;
+\item a replicated finding that hyperbolic geometry gives lightweight heads on frozen features no consistent advantage, for three head types on three sealed test sets, with a pre-registered equivalence test;
 \item a synthetic study showing that tree depth and width do not create a hyperbolic advantage for learned heads;
-\item a pre-registered benchmark of eight frozen encoders on two fine-grained domains (FineGym and Diving48), showing that the pretraining recipe dominates and how its effect depends on the domain.
+\item a pre-registered benchmark of eight frozen encoders on two fine-grained domains (FineGym and Diving48), showing that the choice of pretrained encoder dominates and that the ranking depends on the domain.
 \end{itemize}
 
 \section{Data and protocol}
@@ -56,16 +56,16 @@ Our contributions are:
 \item \emph{Test B:} 10 videos, 1,112 clips.
 \item \emph{Test C:} 10 further videos drawn uniformly at random with a fixed seed, 1,331 clips.
 \end{itemize}
-Each test set was sealed (plan hashes recorded) before any model it evaluates was trained, and each was scored once.
+\textbf{Test-set use.} Each test set was sealed (clip lists and plans hashed) before the heads in its primary geometry evaluation were trained, and that primary evaluation was run once: Test A for the self-supervised heads, Test B for the self-supervised and containment heads, and Test C for all three head types including the pre-registered oracle. The frozen-encoder analyses (duration matching, VideoMAE, and the eight-encoder benchmark) were run later and reuse these spent test sets. They involve no training or model selection on test data; the eight-encoder benchmark and its hypotheses were pre-registered before it was run, while the earlier duration-matching and VideoMAE analyses on Tests A and B are exploratory and were replicated on Test C. Plan hashes establish file identity; the dated plan files and run logs are archived in the code repository.
 
 \textbf{Second domain.} Diving48~\cite{li2018resound} contains competitive dives whose 48 classes are combinations of four attributes: take-off, somersaults, twists and flight position. It was built to minimise scene and static-pose cues. We use the V2 test split (1,970 clips from 26 source videos). A query--candidate score is the number of leading attributes shared, in the order take-off $\to$ somersaults $\to$ twists $\to$ position, divided by 4. Lift and controls are computed as for FineGym, with retrieval restricted to other source videos.
 
 \textbf{Features.}
 \begin{itemize}
-\item \emph{Sampling:} each clip is represented by 16 frames sampled uniformly at $224{\times}224$.
+\item \emph{Sampling:} each clip is represented by 16 frames sampled uniformly at $224{\times}224$ for every encoder. This common budget is below the 64 frames used by the official V-JEPA~2 checkpoints, so models are compared at a shared input budget rather than at each model's recommended setting.
 \item \emph{Video encoders:} embeddings are the mean of the last hidden state.
 \item \emph{Image encoders:} per-frame embeddings are averaged over the 16 frames.
-\item \emph{Reproducibility:} frame extraction and embedding were reproduced bit-exactly against stored tensors before every run.
+\item \emph{Reproducibility gates:} for the V-JEPA~2-L pipeline used by all heads, frame extraction and embedding were re-run on stored development clips and matched the stored tensors bit-exactly before each test set was processed. For the other encoders, each run first embedded one clip twice and required a maximum absolute difference below $10^{-3}$ (a determinism check, not a comparison with stored tensors).
 \end{itemize}
 
 \textbf{Metric.} For each query clip we retrieve its nearest neighbour among clips from \emph{other} videos.
@@ -86,8 +86,8 @@ Each test set was sealed (plan hashes recorded) before any model it evaluates wa
 Hyperparameters were fixed in advance; no search was run.
 
 \section{Results}
-\subsection{Geometry does not matter}
-Table~\ref{tab:geom} and Fig.~\ref{fig:geom} report every matched hyperbolic--Euclidean comparison. No difference exceeds 0.02. The pre-registered label-supervised comparison on Test C, which gives hyperbolic space the explicit tree it is designed for, is $-0.005$ [$-0.010$, $0.001$]. This lies inside the pre-registered equivalence margin of $\pm0.03$, and in fact inside $\pm0.01$.
+\subsection{Geometry gives no consistent advantage}
+Table~\ref{tab:geom} and Fig.~\ref{fig:geom} report every matched hyperbolic--Euclidean comparison. No point estimate exceeds 0.02 in magnitude, and the signs are mixed. The pre-registered label-supervised comparison on Test C, which gives hyperbolic space the explicit tree it is designed for, is $-0.005$ [$-0.010$, $0.001$], inside the pre-registered equivalence margin of $\pm0.03$. The other comparisons were not equivalence tests and should be read individually: one shows a small hyperbolic advantage (Test B self-supervised, $+0.005$ [$0.001$, $0.010$]), and the two containment comparisons have intervals too wide to establish equivalence at $\pm0.03$, although neither favours hyperbolic space.
 
 The containment objective made embedding radius encode temporal scale. Windows sat nearer the origin than their clips for 100\% of clips, with a Spearman correlation of 0.705. Its Euclidean twin did so equally (0.706). The effect therefore comes from the objective, not the geometry.
 
@@ -139,7 +139,7 @@ Table~\ref{tab:enc} and Fig.~\ref{fig:enc} compare eight frozen encoders under t
 \textbf{Pre-registered tests.}
 \begin{itemize}
 \item Every self-supervised video encoder exceeds duration (all CIs exclude 0).
-\item Feature prediction beats pixel reconstruction at equal backbone size: V-JEPA~2-L $-$ VideoMAE-L $= +0.042$ [$0.007$, $0.077$].
+\item The feature-prediction checkpoint beats the pixel-reconstruction checkpoint of equal backbone size: V-JEPA~2-L $-$ VideoMAE-L $= +0.042$ [$0.007$, $0.077$]. The two also differ in pretraining data, schedule and compute, so this compares released checkpoints, not objectives in isolation.
 \item V-JEPA~2 does not lose hierarchy with scale: from ViT-H to ViT-g the gain is $+0.041$ [$0.028$, $0.056$].
 \end{itemize}
 
@@ -149,12 +149,13 @@ Table~\ref{tab:enc} and Fig.~\ref{fig:enc} compare eight frozen encoders under t
 \item Language-supervised CLIP~\cite{radford2021clip} is the weakest encoder.
 \item A VideoMAE backbone fine-tuned on Kinetics-400 action labels~\cite{kay2017kinetics} is the strongest, by $+0.195$ over its self-supervised counterpart.
 \end{itemize}
-The spread across encoders (0.14--0.35) is roughly ten times the largest geometry difference observed on real data.
+The spread across encoders (0.14--0.35) is roughly ten times the largest geometry difference (point estimate) observed on real data.
 
 \begin{table}[t]
 \centering\small
 \caption{Pooled duration-matched hierarchy lift of frozen encoders (Tests A+B+C, 3,278 queries, 26 videos; stratified video-bootstrap 95\% CI).}
 \label{tab:enc}
+\resizebox{\linewidth}{!}{%
 \begin{tabular}{llc}
 \toprule
 Encoder & Pretraining & Lift \\
@@ -169,7 +170,7 @@ VideoMAE-B & video; pixel reconstruction & 0.153 [0.100, 0.201] \\
 CLIP ViT-L/14 (per frame) & image; language-supervised & 0.138 [0.090, 0.191] \\
 Duration-only control & -- & 0.032 [0.022, 0.043] \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{table}
 
 \begin{figure}[t]
@@ -185,7 +186,7 @@ Table~\ref{tab:div} reports the pre-registered Diving48 benchmark. Absolute lift
 \textbf{Pre-registered tests.}
 \begin{itemize}
 \item Every self-supervised video encoder exceeds duration (all CIs exclude 0), replicating the FineGym result.
-\item Feature prediction again beats pixel reconstruction at equal size: V-JEPA~2-L $-$ VideoMAE-L $= +0.020$ [$0.006$, $0.035$].
+\item V-JEPA~2-L again beats VideoMAE-L: $+0.020$ [$0.006$, $0.035$].
 \item The predicted advantage of the largest video model (V-JEPA~2-g) over DINOv2 points in the predicted direction but is not significant: $+0.014$ [$-0.001$, $0.029$].
 \end{itemize}
 
@@ -220,9 +221,9 @@ Duration-only control & 0.002 [$-$0.012, 0.014] \\
 \end{table}
 
 \section{Discussion}
-\textbf{Why geometry does not matter here.} Hyperbolic space wins when an explicit tree must be embedded with little room. Our heads instead map noisy encoder features to an embedding and must generalise to unseen videos. In that regime the bottleneck is how much hierarchy the features carry, as the 2.5-fold spread between encoders shows, and how well the head generalises from few videos. Space is not the constraint. Our synthetic features encode hierarchy additively, which suits Euclidean space. Real encoders might organise hierarchy differently, so deep procedural hierarchies remain the natural next test.
+\textbf{Why geometry gives no advantage here.} Hyperbolic space wins when an explicit tree must be embedded with little room. Our heads instead map noisy encoder features to an embedding and must generalise to unseen videos. In that regime the bottleneck is how much hierarchy the features carry, as the 2.5-fold spread between encoders shows, and how well the head generalises from few videos. Space is not the constraint. Our synthetic features encode hierarchy additively, which suits Euclidean space. Real encoders might organise hierarchy differently, so deep procedural hierarchies remain the natural next test.
 
-\textbf{What carries action hierarchy.} For FineGym, much of the element identity is visible in single frames as body configuration on the apparatus. This explains why DINOv2's per-frame features beat current self-supervised video models on FineGym, and why CLIP, whose caption alignment rarely names gymnastic elements, is weakest. On Diving48, where classes differ by motion within near-identical scenes, the image models lose their lead and feature-predictive video models move ahead, although this shift is modest and partly depends on how the attribute tree is ordered. Which encoder carries the most hierarchy therefore depends on whether the hierarchy is visible in single frames. The Kinetics-supervised model is strongest. Kinetics is a broad human-action dataset that may overlap with this domain, so we cannot separate the benefit of label supervision from that of domain match. Among self-supervised video models, feature prediction beats pixel reconstruction in both domains. The benefit of scale seen on FineGym did not replicate on Diving48.
+\textbf{What carries action hierarchy.} We hypothesise that, for FineGym, much of the element identity is visible in individual frames as body configuration on the apparatus. This would explain why DINOv2's frame-averaged features beat current self-supervised video models on FineGym, and why CLIP, whose caption alignment rarely names gymnastic elements, is weakest. Our image features average 16 frames, so they do not test single-frame sufficiency directly. On Diving48, where classes differ by motion within near-identical scenes, the image models lose their lead and V-JEPA~2 models move ahead, although this shift is modest and partly depends on how the attribute tree is ordered. The results are therefore consistent with the encoder ranking depending on how much of the hierarchy is visible in static appearance. The Kinetics-supervised model is strongest. Kinetics is a broad human-action dataset that may overlap with this domain, so we cannot separate the benefit of label supervision from that of domain match. Among self-supervised video models, the V-JEPA~2 checkpoints beat the VideoMAE checkpoints of equal size in both domains; because pretraining data and compute also differ, this does not isolate the objective. The benefit of scale seen on FineGym did not replicate on Diving48.
 
 \textbf{Recommendations.}
 \begin{itemize}
@@ -239,14 +240,16 @@ Duration-only control & 0.002 [$-$0.012, 0.014] \\
 \item The test sets contain few videos (6, 10 and 10).
 \item The heads are light heads on frozen features, not end-to-end hyperbolic training.
 \item The encoder analyses on Tests A and B reuse spent test sets. They are frozen-model comparisons, involving no model selection, and Test C replicates them.
-\item Two execution issues are disclosed in the supplementary log. First, a data-type error crashed one training run before any test scoring, and the run was repeated. Second, CLIP was re-run after a library API fix.
+\item Encoders are compared at a common 16-frame budget and as released checkpoints; differences in pretraining data, compute and recommended frame count are not controlled.
+\item The conclusions concern lightweight heads on frozen features; they do not rule out benefits of hyperbolic geometry in end-to-end training or for other hierarchies.
+\item Two execution issues are disclosed in the run logs in the code repository. First, a data-type error crashed one training run before any test scoring, and the run was repeated. Second, CLIP was re-run after a library API fix.
 \end{itemize}
 
 \section{Conclusion}
-Frozen video and image encoders organise fine-grained gymnastics clips by their event--set--element hierarchy, beyond what clip duration explains, consistently across three sealed test sets, and they organise diving clips by their attribute hierarchy as well. Hyperbolic geometry adds nothing over a matched Euclidean space, with or without supervision, and in deeper synthetic trees. The pretraining recipe changes hierarchy retrieval roughly ten times more than geometry does. Feature-predictive video pretraining beats pixel reconstruction in both domains, while image features compete only where the hierarchy is visible in single frames. For fine-grained action hierarchy, the encoder, not the embedding geometry, is where the hierarchy lives.
+Frozen video and image encoders organise fine-grained gymnastics clips by their event--set--element hierarchy, beyond what clip duration explains, consistently across three sealed test sets, and they organise diving clips by their attribute hierarchy as well. For lightweight heads on frozen features, hyperbolic geometry gave no consistent advantage over a matched Euclidean space, with or without supervision, and in deeper synthetic trees; the pre-registered supervised comparison met its equivalence margin. The choice of pretrained encoder changed hierarchy retrieval roughly ten times more than geometry did. V-JEPA~2 checkpoints beat VideoMAE checkpoints of equal size in both domains, while frame-averaged image features competed strongly only on FineGym. In this setting, the encoder, not the embedding geometry, is where the hierarchy lives.
 
 \section*{Data and code availability}
-Code, pre-registrations (with hashes) and result tables are available at \url{https://github.com/MaskatShovo/encoders-not-geometry}.
+Code, pre-registrations (with hashes), result tables and run logs are available at \url{https://github.com/MaskatShovo/encoders-not-geometry}.
 
 \section*{Declaration of generative AI use}
 AI assistants (Claude Code, OpenAI Codex) were used under the author's direction to write analysis code, run experiments and draft text. The author reviewed all outputs and takes full responsibility for the content.

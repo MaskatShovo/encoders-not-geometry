@@ -1,0 +1,26 @@
+{
+  "hyperbolic": {
+    "spearman_radius_vs_scale": 0.7048055312607847,
+    "frac_clip_radius_gt_parent": 1.0,
+    "clip_radius": [
+      0.26477620005607605,
+      0.7142986059188843
+    ],
+    "window_radius": [
+      0.10928455740213394,
+      0.4108080267906189
+    ]
+  },
+  "euclidean": {
+    "spearman_radius_vs_scale": 0.7062559518854269,
+    "frac_clip_radius_gt_parent": 1.0,
+    "clip_radius": [
+      0.28507712483406067,
+      0.7932279706001282
+    ],
+    "window_radius": [
+      0.11052317172288895,
+      0.43814772367477417
+    ]
+  }
+}

@@ -13,7 +13,7 @@ Code and pre-registrations for the paper **"Encoders, not geometry: a pre-regist
 | `preregistration/` | Pre-registration documents, written before the corresponding test sets were scored. `SHA256SUMS.txt` lists hashes of the files in this release. |
 | `code/` | One script per study step (`stepNN_*.py`), plus table and figure scripts (`phase4_*.py`). |
 | `paper/` | LaTeX source (Elsevier `elsarticle`), bibliography, highlights and figures. |
-| `results/` | Result tables included in this release. |
+| `results/` | Result tables, paired comparisons, completion records and run logs for every step from 30G to 41, copied unchanged from the original run folders (folder names carry UTC timestamps). Large binary files (embeddings, checkpoints) are not included. |
 
 ## Main steps
 | Step | Script | What it does |
@@ -26,6 +26,10 @@ Code and pre-registrations for the paper **"Encoders, not geometry: a pre-regist
 | 39a | `step39a_synthetic_depth.py` | Synthetic tree depth/width study |
 | 40 | `step40_encoder_benchmark.py` | Eight-encoder benchmark on FineGym |
 | 41 | `step41_diving48.py` | Eight-encoder replication on Diving48 |
+
+## Notes on the results folders
+- `finegym_step40_encoder_benchmark_20261122T010404Z` is a superseded 7-encoder run; the CLIP embedding call was fixed and the final 8-encoder run is `..._20261122T012006Z`. Both are kept for transparency.
+- Test-set use: each test set's primary geometry evaluation was run once (Test A: step 31; Test B: step 35; Test C: step 38). Later frozen-encoder analyses (steps 36, 37, 40) reuse these sets; see the paper for details.
 
 ## Running
 The scripts were written for Google Colab (T4 GPU) with Google Drive mounted at `/content/gdrive_verified`. Edit the path constants at the top of each script to match your setup. Main dependencies: Python 3.10+, PyTorch, Hugging Face `transformers`, NumPy, pandas, scikit-learn, decord/OpenCV.

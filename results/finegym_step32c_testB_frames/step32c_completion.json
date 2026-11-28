@@ -1,0 +1,15 @@
+{
+  "stage": "32c",
+  "utc": "2026-11-10T20:25:12.343953+00:00",
+  "acceptance": {
+    "valid": "1112/1112",
+    "bad": [],
+    "missing": [],
+    "extra": [],
+    "max_seek_error_s": 0.020000000001346,
+    "retries": 0,
+    "PASS": true
+  },
+  "plan_sha256": "0008581695678172c1b92942e6561123db4d881426e71c18fc10132cb35df980",
+  "sealed": true
+}

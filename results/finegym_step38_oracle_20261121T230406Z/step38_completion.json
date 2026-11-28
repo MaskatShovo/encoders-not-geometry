@@ -1,0 +1,112 @@
+{
+  "stage": "38",
+  "run": "20261121T230406Z",
+  "status": "COMPLETE",
+  "test_C_scored_once": true,
+  "prereg_sha256": "9fc12a3cf163344e23cae5c176b92c55e735fc6dc30b00b0f7b7a1d1f52ae7b9",
+  "test_C_plan_sha256": "3d58b881d8104e7b381b0c7f58e1f79440fd18e16e107cb84de5096f5f8f16ad",
+  "test_C_lock_sha256": "cc94c62d120abf642a77c0caecbaac647c154968cf6e144d0794cbe20645435a",
+  "primary": {
+    "pool": "unmatched",
+    "role": "PRIMARY",
+    "a": "oracle_hyperbolic",
+    "b": "oracle_euclidean",
+    "mean_diff": -0.0051,
+    "ci95": [
+      -0.0097,
+      0.0013
+    ]
+  },
+  "verdict": "practically equivalent (CI within +-0.03)",
+  "dev_val_sanity": {
+    "pca32": 0.1615,
+    "oracle_euclidean": 0.1495,
+    "oracle_hyperbolic": 0.1473
+  },
+  "dev_train_apparatus": [
+    3,
+    4
+  ],
+  "training": [
+    {
+      "geometry": "euclidean",
+      "seed": 0,
+      "loss_first": 9.676562453106381,
+      "loss_last": 4.384119308887263,
+      "tau": 0.11604280010588705,
+      "sha256": "4edcd4e5187cb7da06a9bc33818f6ccc9dc33028cd388a576e29d1cdd86a247e"
+    },
+    {
+      "geometry": "hyperbolic",
+      "seed": 0,
+      "loss_first": 13.222473483575941,
+      "loss_last": 4.503810224329692,
+      "tau": 0.1169874746987568,
+      "sha256": "4d41eff28d4a14dc2f2e6e13b1b188a1da0136237458904a62b95e8b39ce50c0"
+    },
+    {
+      "geometry": "euclidean",
+      "seed": 1,
+      "loss_first": 9.677946642446964,
+      "loss_last": 4.378432834709106,
+      "tau": 0.1159622114373021,
+      "sha256": "18e9c242bcf7a8dfa500a1bb8073c90358a1e29aaf83d806464060e42a741fcc"
+    },
+    {
+      "geometry": "hyperbolic",
+      "seed": 1,
+      "loss_first": 13.222954329325031,
+      "loss_last": 4.495419219497224,
+      "tau": 0.1169699963029023,
+      "sha256": "a4964a3baa1ff469e13fa0292cdf098c8e98ce9a89779a5b2fac590720527d37"
+    },
+    {
+      "geometry": "euclidean",
+      "seed": 2,
+      "loss_first": 9.66304508426878,
+      "loss_last": 4.3898188509055975,
+      "tau": 0.11595663493785444,
+      "sha256": "54c24afd6279d4c81e96cc628818af157222e736d29a270eb96f6396b821952a"
+    },
+    {
+      "geometry": "hyperbolic",
+      "seed": 2,
+      "loss_first": 13.221909957186476,
+      "loss_last": 4.511090796583549,
+      "tau": 0.11698377688728953,
+      "sha256": "fb25b7029a0ff4e8904b3034de6870ba038f0b2f94ee7530fa8b390211d87994"
+    },
+    {
+      "geometry": "euclidean",
+      "seed": 3,
+      "loss_first": 9.717649990635381,
+      "loss_last": 4.397462612336503,
+      "tau": 0.11642888697653234,
+      "sha256": "be5c08ff23dfb8a57f0fd750893c791a6fef94ab7b2e0ba862e56d53ae53f3a3"
+    },
+    {
+      "geometry": "hyperbolic",
+      "seed": 3,
+      "loss_first": 13.288168546036497,
+      "loss_last": 4.522315119541275,
+      "tau": 0.11735649937885156,
+      "sha256": "14563aa6f6b7e2333ee0f976f26ed0149883cd896fe400271739564cf5fdfda2"
+    },
+    {
+      "geometry": "euclidean",
+      "seed": 4,
+      "loss_first": 9.617476446160827,
+      "loss_last": 4.383691219617398,
+      "tau": 0.11586421183271839,
+      "sha256": "34d6a9dfdf6a962a1fe4c2c84265e7255ec981044f7ca8a21c9e96d17b1ac2d7"
+    },
+    {
+      "geometry": "hyperbolic",
+      "seed": 4,
+      "loss_first": 13.12753753586462,
+      "loss_last": 4.49284225596409,
+      "tau": 0.11683285608119974,
+      "sha256": "23d7e846c52c9c4578a794aa4a3373cf178d4747455fe5cd8dc1304e8425b4a3"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+test,pool,a,b,mean_diff,ci95
+testA,unmatched,videomae_frozen,duration_only,0.022,"[-0.1561, 0.1387]"
+testA,unmatched,videomae_frozen,vjepa2_frozen,-0.0675,"[-0.2068, 0.0155]"
+testA,unmatched,videomae_pca32,videomae_frozen,0.0056,"[-0.016, 0.0212]"
+testA,duration_matched_25,videomae_frozen,duration_only,0.0786,"[-0.0792, 0.1839]"
+testA,duration_matched_25,videomae_frozen,vjepa2_frozen,-0.0822,"[-0.1892, -0.0191]"
+testA,duration_matched_25,videomae_pca32,videomae_frozen,-0.0,"[-0.0357, 0.0179]"
+testB,unmatched,videomae_frozen,duration_only,0.0603,"[-0.0263, 0.1361]"
+testB,unmatched,videomae_frozen,vjepa2_frozen,-0.0528,"[-0.1333, 0.0283]"
+testB,unmatched,videomae_pca32,videomae_frozen,0.0051,"[-0.0219, 0.0327]"
+testB,duration_matched_25,videomae_frozen,duration_only,0.1181,"[0.0252, 0.1973]"
+testB,duration_matched_25,videomae_frozen,vjepa2_frozen,-0.0453,"[-0.1165, 0.0241]"
+testB,duration_matched_25,videomae_pca32,videomae_frozen,-0.0024,"[-0.019, 0.0103]"

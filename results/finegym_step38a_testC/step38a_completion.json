@@ -1,0 +1,22 @@
+{
+  "stage": "38a",
+  "utc": "2026-11-21T22:47:53.837521+00:00",
+  "status": "SEALED",
+  "acceptance": {
+    "clips": 1331,
+    "valid": 1331,
+    "bad": [],
+    "PASS": true,
+    "eligible_queries": 478,
+    "videos": 10
+  },
+  "embed_gate": [
+    true,
+    true,
+    true
+  ],
+  "lock_sha256": "cc94c62d120abf642a77c0caecbaac647c154968cf6e144d0794cbe20645435a",
+  "plan_sha256": "3d58b881d8104e7b381b0c7f58e1f79440fd18e16e107cb84de5096f5f8f16ad",
+  "sealed_before_step38_training": true,
+  "rule": "Test C is scored ONCE, only after Step 38 models are frozen."
+}

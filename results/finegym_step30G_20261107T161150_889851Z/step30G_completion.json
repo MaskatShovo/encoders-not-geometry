@@ -1,0 +1,38 @@
+{
+  "stage": "30G",
+  "run": "20261107T161150_889851Z",
+  "status": "COMPLETE",
+  "checks": {
+    "six_videos": true,
+    "video_integrity": true,
+    "video_sample_decode": true,
+    "planned_timestamps_valid": true,
+    "old_timestamps_reproduced": true,
+    "all_locked_videos_in_plan": true,
+    "selected_ids_unique": true,
+    "protected_inputs_unchanged": true,
+    "spotcheck_decode": true
+  },
+  "planned_clips": 835,
+  "eligible_queries": 270,
+  "eligible_parent_events": 73,
+  "nonplanned_timestamp_exceptions": 0,
+  "input_unchanged": {
+    "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30F_test_set_lock.csv": true,
+    "/content/gdrive_verified/MyDrive/GATH_JEPA/data/finegym/finegym_annotation_info_v1.1.json": true,
+    "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_complete_hierarchy_mapping.csv": true,
+    "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_expanded_corrected_timestamps.csv": true
+  },
+  "report_directory": "/content/gdrive_verified/MyDrive/GATH_JEPA/results/finegym_step30G_20261107T161150_889851Z",
+  "completed_utc": "2026-11-07T16:29:29.599602+00:00",
+  "visual_review": {
+    "reviewer": "Codex",
+    "clips_reviewed": 5,
+    "result": "PASS",
+    "notes": "First/middle/last frames reviewed for five 16-frame clips: decoded gymnastics footage, plausible progression, no blank or visibly corrupted samples. Limited data-quality review, not semantic class-label verification.",
+    "max_spot_seek_error_seconds": 0.019411764705182577
+  },
+  "plan_sha256": "868d5ced00ec33bdb0c05d5a65c141c3b7fb0a5a80215d2a53bf9ff6310bb30b",
+  "query_manifest_sha256": "74ff8f57c03c30b985301ac7acd1831007d5a289f2b57f69b9956bd10e058dff",
+  "model_evaluation_performed": false
+}

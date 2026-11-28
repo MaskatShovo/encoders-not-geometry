@@ -1,0 +1,19 @@
+{
+  "stage": "33-plan",
+  "utc": "2026-11-12T16:29:44.465013+00:00",
+  "amendment": "A1",
+  "window_s": 32.0,
+  "stride_s": 16.0,
+  "windows": {
+    "development": 93,
+    "test_B": 313
+  },
+  "clips": {
+    "development": 383,
+    "test_B": 1112
+  },
+  "fully_contained_fraction": 1.0,
+  "windows_sha256": "32b37a7ebf17be2425aa477c3aa86ca97124d191ad2bd39e71fd49f4da943cea",
+  "assignment_sha256": "5ebba52271dc7768670c0d603cca6960adfceedcd15383359a3dbc302a63777b",
+  "labels_used": false
+}
