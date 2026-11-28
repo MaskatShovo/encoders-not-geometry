@@ -2,6 +2,7 @@
 % Pattern Recognition Letters submission (Elsevier elsarticle class; swap to the journal's own class file if the Guide for Authors requires it).
 \usepackage{amsmath,amssymb,graphicx,booktabs,multirow}
 \usepackage[hidelinks]{hyperref}
+\emergencystretch=1.5em
 \journal{Pattern Recognition Letters}
 
 \begin{document}
@@ -43,7 +44,7 @@ We ask three questions:
 Our contributions are:
 \begin{itemize}
 \item a hierarchical retrieval protocol with duration controls, a duration-matched pool and a video-level bootstrap;
-\item a replicated finding that hyperbolic geometry gives lightweight heads on frozen features no consistent advantage, for three head types on three sealed test sets, with a pre-registered equivalence test;
+\item evidence, replicated on three sealed test sets and three head types, that hyperbolic geometry gives lightweight heads on frozen features no consistent advantage, including a pre-registered equivalence test;
 \item a synthetic study showing that tree depth and width do not create a hyperbolic advantage for learned heads;
 \item a pre-registered benchmark of eight frozen encoders on two fine-grained domains (FineGym and Diving48), showing that the choice of pretrained encoder dominates and that the ranking depends on the domain.
 \end{itemize}
@@ -139,13 +140,13 @@ Table~\ref{tab:enc} and Fig.~\ref{fig:enc} compare eight frozen encoders under t
 \textbf{Pre-registered tests.}
 \begin{itemize}
 \item Every self-supervised video encoder exceeds duration (all CIs exclude 0).
-\item The feature-prediction checkpoint beats the pixel-reconstruction checkpoint of equal backbone size: V-JEPA~2-L $-$ VideoMAE-L $= +0.042$ [$0.007$, $0.077$]. The two also differ in pretraining data, schedule and compute, so this compares released checkpoints, not objectives in isolation.
+\item At equal backbone size, the V-JEPA~2 checkpoint (feature prediction) beats the VideoMAE checkpoint (pixel reconstruction): V-JEPA~2-L $-$ VideoMAE-L $= +0.042$ [$0.007$, $0.077$]. The two also differ in pretraining data, schedule and compute, so this compares released checkpoints, not objectives in isolation.
 \item V-JEPA~2 does not lose hierarchy with scale: from ViT-H to ViT-g the gain is $+0.041$ [$0.028$, $0.056$].
 \end{itemize}
 
 \textbf{Exploratory comparisons.}
 \begin{itemize}
-\item A per-frame image model trained by self-distillation, DINOv2~\cite{oquab2024dinov2}, beats every self-supervised video model ($+0.074$ over V-JEPA~2-L).
+\item DINOv2~\cite{oquab2024dinov2}, an image model trained by self-distillation and applied per frame, beats every self-supervised video model ($+0.074$ over V-JEPA~2-L).
 \item Language-supervised CLIP~\cite{radford2021clip} is the weakest encoder.
 \item A VideoMAE backbone fine-tuned on Kinetics-400 action labels~\cite{kay2017kinetics} is the strongest, by $+0.195$ over its self-supervised counterpart.
 \end{itemize}
