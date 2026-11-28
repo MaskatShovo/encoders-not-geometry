@@ -16,7 +16,7 @@
 \begin{abstract}
 Fine-grained human actions form hierarchies, and hyperbolic embeddings are often proposed to represent them. We test this claim on FineGym gymnastics, using a protocol built to resist common evaluation pitfalls:
 a cross-video hierarchical retrieval metric with a duration-only control and a duration-matched candidate pool;
-three disjoint test sets (26 videos, 3,278 clips), each sealed before the models in its primary evaluation were trained;
+three disjoint test sets (26 videos, 3,278 clips), each sealed before its first evaluation, with heads trained on development data only and frozen beforehand;
 matched Euclidean twins for every hyperbolic model;
 and pre-registered primary comparisons.
 Across six matched comparisons covering self-supervised, containment-trained and label-supervised lightweight heads on frozen features, hyperbolic geometry gives no consistent retrieval advantage (all differences within 0.02). The pre-registered label-supervised comparison meets its pre-registered equivalence margin of $\pm 0.03$. A synthetic study finds no hyperbolic advantage for deeper and wider trees, even at two dimensions.
@@ -57,7 +57,12 @@ Our contributions are:
 \item \emph{Test B:} 10 videos, 1,112 clips.
 \item \emph{Test C:} 10 further videos drawn uniformly at random with a fixed seed, 1,331 clips.
 \end{itemize}
-\textbf{Test-set use.} Each test set was sealed (clip lists and plans hashed) before the heads in its primary geometry evaluation were trained, and that primary evaluation was run once: Test A for the self-supervised heads, Test B for the self-supervised and containment heads, and Test C for all three head types including the pre-registered oracle. The frozen-encoder analyses (duration matching, VideoMAE, and the eight-encoder benchmark) were run later and reuse these spent test sets. They involve no training or model selection on test data; the eight-encoder benchmark and its hypotheses were pre-registered before it was run, while the earlier duration-matching and VideoMAE analyses on Tests A and B are exploratory and were replicated on Test C. Plan hashes establish file identity; the dated plan files and run logs are archived in the code repository.
+\textbf{Test-set use.} All heads were trained on development data only and frozen before any test evaluation. Each test set's clip list was fixed and hashed before that set was first evaluated, and each set's primary geometry evaluation was run once. Sealing did not always precede training: the self-supervised heads already existed, frozen, when Test B was sealed. The chronology, from the dated run records, is as follows.
+\begin{itemize}
+\item \emph{Test A:} the self-supervised heads were evaluated once (10 Nov.\ 2026).
+\item \emph{Test B:} sealed after Test A was scored (10 Nov.). The containment heads were trained on development data after sealing (12 Nov.), and the self-supervised and containment heads were evaluated once (12 Nov.).
+\item \emph{Test C:} sealed (21 Nov.) before the pre-registered oracle heads were trained. All three head types were then evaluated once in a single run.
+\end{itemize} The frozen-encoder analyses (duration matching, VideoMAE, and the eight-encoder benchmark) were run later and reuse these spent test sets. They involve no training or model selection on test data; the eight-encoder benchmark and its hypotheses were pre-registered before it was run, while the earlier duration-matching and VideoMAE analyses on Tests A and B are exploratory and were replicated on Test C. Plan hashes establish file identity; the dated plan files and run logs are archived in the code repository.
 
 \textbf{Second domain.} Diving48~\cite{li2018resound} contains competitive dives whose 48 classes are combinations of four attributes: take-off, somersaults, twists and flight position. It was built to minimise scene and static-pose cues. We use the V2 test split (1,970 clips from 26 source videos). A query--candidate score is the number of leading attributes shared, in the order take-off $\to$ somersaults $\to$ twists $\to$ position, divided by 4. Lift and controls are computed as for FineGym, with retrieval restricted to other source videos.
 

@@ -3,9 +3,15 @@
 Code and pre-registrations for the paper **"Encoders, not geometry: a pre-registered study of temporal action hierarchy in frozen video representations"** (Maskat Ibne Wahid, BRAC University; under submission to *Pattern Recognition Letters*).
 
 ## Summary
-- **Geometry:** hyperbolic and matched Euclidean heads are indistinguishable across six matched comparisons on FineGym, with a pre-registered equivalence margin. A synthetic depth study finds the same.
-- **Encoders:** eight frozen encoders differ about 2.5-fold in how much action hierarchy they carry, roughly ten times the largest geometry effect.
-- **Second domain:** on Diving48, feature prediction (V-JEPA 2) again beats pixel reconstruction (VideoMAE), and image models lose their FineGym lead.
+All findings concern lightweight heads trained on frozen encoder features.
+- **Geometry:** across six matched comparisons on FineGym, hyperbolic heads show no consistent advantage over their Euclidean twins. All point estimates are within 0.02, and the signs are mixed.
+  - The pre-registered label-supervised comparison meets its pre-registered equivalence margin of ±0.03.
+  - The other comparisons are not equivalence tests. One shows a small hyperbolic advantage, and two are too uncertain to call either way.
+  - A synthetic depth study finds no hyperbolic advantage either.
+- **Encoders:** eight frozen encoders differ about 2.5-fold in how much action hierarchy they carry. That spread is roughly ten times the largest observed geometry difference.
+  - The V-JEPA 2 checkpoints exceed the VideoMAE checkpoints of equal backbone size.
+  - These are released checkpoints that also differ in pretraining data, compute and recommended frame count, so this does not isolate the pretraining objective.
+- **Second domain:** on Diving48, V-JEPA 2-L again exceeds VideoMAE-L, and frame-averaged image models lose their FineGym lead.
 
 ## Repository layout
 | Folder | Contents |
