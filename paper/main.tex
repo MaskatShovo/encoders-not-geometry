@@ -1,5 +1,5 @@
-\documentclass[preprint,12pt]{elsarticle}
-% Pattern Recognition Letters submission (Elsevier elsarticle class; swap to the journal's own class file if the Guide for Authors requires it).
+\documentclass[5p,times]{elsarticle}
+% Pattern Recognition Letters requires a double-column manuscript of at most 7 pages.
 \usepackage{amsmath,amssymb,graphicx,booktabs,multirow}
 \usepackage[hidelinks]{hyperref}
 \emergencystretch=1.5em
@@ -10,15 +10,15 @@
 
 \title{Encoders, not geometry: a pre-registered study of temporal action hierarchy in frozen video representations}
 
-\author{Maskat Ibne Wahid}
-\address{BRAC University, Dhaka, Bangladesh}
+\author{Maskat Ibne Wahid\corref{cor1}}
+\ead{INSTITUTIONAL-EMAIL@bracu.ac.bd}
+\cortext[cor1]{Corresponding author.}
+\address{BRAC University, Kha 224 Bir Uttam Rafiqul Islam Avenue, Merul Badda, Dhaka 1212, Bangladesh}
 
 \begin{abstract}
-Human actions are often hierarchical: fine-grained actions sit inside coarser-grained actions at higher levels, and hyperbolic embeddings are often proposed to represent such hierarchies. We test this claim on FineGym gymnastics, using a protocol designed to avoid typical evaluation errors: a cross-video hierarchical retrieval metric with a duration-only control and a duration-matched candidate pool; three disjoint test sets (26 videos, 3,278 clips), each sealed prior to its first evaluation, with heads trained only on development data and frozen beforehand; matched Euclidean twins for each hyperbolic model; and pre-registered primary comparisons.
-In six matched comparisons covering self-supervised, containment-trained and label-supervised lightweight heads on frozen features, hyperbolic geometry does not provide a consistent retrieval advantage (all differences are within 0.02). The pre-registered label-supervised comparison meets its pre-registered equivalence margin of $\pm 0.03$.
-A synthetic study also found no hyperbolic advantage for deeper and wider trees, even in two dimensions.
-In contrast, a pre-registered benchmark of eight frozen encoders shows that every encoder carries hierarchy beyond clip duration, but the amount varies 2.5-fold. Both a Kinetics-supervised video model and an image self-distillation model (DINOv2) perform better than all self-supervised video models. Among those, the V-JEPA~2 (feature prediction) checkpoints outperform the VideoMAE (pixel reconstruction) checkpoints on backbones of the same size.
-A second pre-registered benchmark on Diving48, a dataset that requires reasoning about time, confirms two trends: every self-supervised video encoder outperforms duration, and V-JEPA~2-L outperforms VideoMAE-L. The image models, however, drop to the middle of the ranking there.
+Hyperbolic embeddings are often proposed to represent the hierarchies of fine-grained human actions. We test this claim on FineGym gymnastics, using a protocol designed to avoid typical evaluation errors: a cross-video hierarchical retrieval metric with duration controls; three disjoint test sets (26 videos, 3,278 clips), each sealed prior to its first evaluation, with heads trained only on development data; matched Euclidean twins; and pre-registered comparisons.
+In six matched comparisons of lightweight heads on frozen features, hyperbolic geometry does not provide a consistent retrieval advantage (all differences are within 0.02), and the pre-registered label-supervised comparison meets its equivalence margin of $\pm 0.03$. A synthetic study also found no hyperbolic advantage for deeper and wider trees.
+In contrast, a pre-registered benchmark of eight frozen encoders shows that every encoder carries hierarchy beyond clip duration, but the amount varies 2.5-fold; the V-JEPA~2 (feature prediction) checkpoints outperform the VideoMAE (pixel reconstruction) checkpoints of the same size. A second pre-registered benchmark on Diving48 confirms both trends, while the image models drop to the middle of the ranking.
 For this frozen-feature, lightweight-head setting, the choice of pretrained encoder affects hierarchy retrieval roughly ten times more than the choice of embedding geometry.
 \end{abstract}
 
@@ -260,8 +260,8 @@ Frozen video and image encoders organise fine-grained gymnastics clips by their 
 \section*{Data and code availability}
 Code, pre-registrations (with hashes), result tables and run logs are available at \url{https://github.com/MaskatShovo/encoders-not-geometry}.
 
-\section*{Declaration of generative AI use}
-AI assistants (Claude Code, OpenAI Codex) were used under the author's direction to write analysis code, run experiments and draft text. The author reviewed all outputs and takes full responsibility for the content.
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+During the preparation of this work the author used Claude Code (Anthropic) and OpenAI Codex to write analysis code, run experiments and draft and edit text. After using these tools, the author reviewed and edited the content as needed and takes full responsibility for the content of the published article.
 
 \section*{CRediT authorship contribution statement}
 \textbf{Maskat Ibne Wahid:} Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Visualization, Writing -- original draft, Writing -- review \& editing.
